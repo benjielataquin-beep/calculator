@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <input type="text" id="display" disabled>
+
+    <div class="buttons">
+        <button class="gray" onclick="clearAll()">AC</button>
+        <button class="gray" onclick="del()">DEL</button>
+        <button class="gray" onclick="selectValue('%')">%</button>
+        <button class="operator" onclick="selectValue('/')">÷</button>
+
+        <button onclick="selectValue('7')">7</button>
+        <button onclick="selectValue('8')">8</button>
+        <button onclick="selectValue('9')">9</button>
+        <button class="operator" onclick="selectValue('*')">×</button>
+
+        <button onclick="selectValue('4')">4</button>
+        <button onclick="selectValue('5')">5</button>
+        <button onclick="selectValue('6')">6</button>
+        <button class="operator" onclick="selectValue('-')">−</button>
+
+        <button onclick="selectValue('1')">1</button>
+        <button onclick="selectValue('2')">2</button>
+        <button onclick="selectValue('3')">3</button>
+        <button class="operator" onclick="selectValue('+')">+</button>
+
+        <button class="zero" onclick="selectValue('0')">0</button>
+        <button onclick="selectValue('.')">.</button>
+        <button class="equal" onclick="calculate()">=</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
